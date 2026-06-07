@@ -1,0 +1,12 @@
+.env
+dist
+logs
+*.log
+coverage
+/node_modules
+*.tsbuildinfo
+.idea
+.vscode
+.DS_Store   
+# Ignore build artifacts
+/build
